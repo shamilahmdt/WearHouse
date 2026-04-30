@@ -267,19 +267,19 @@ const PurchaseBills = () => {
               {/* BILL INFO - no bill_number field, auto-generated */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label className="block mb-1 font-semibold flex items-center gap-1">
+                  <label className="mb-1 font-semibold flex items-center gap-1">
                     <Calendar size={14} /> Bill Date
                   </label>
                   <input type="date" className="border p-2 rounded w-full" {...register("bill_date", { required: true })} />
                 </div>
                 <div>
-                  <label className="block mb-1 font-semibold flex items-center gap-1">
+                  <label className="mb-1 font-semibold flex items-center gap-1">
                     <Calendar size={14} /> Due Date
                   </label>
                   <input type="date" className="border p-2 rounded w-full" {...register("due_date")} />
                 </div>
                 <div>
-                  <label className="block mb-1 font-semibold flex items-center gap-1">
+                  <label className="mb-1 font-semibold flex items-center gap-1">
                     <Building2 size={14} /> Supplier
                   </label>
                   <select className="border p-2 rounded w-full" {...register("supplier", { required: true })}>
@@ -292,7 +292,7 @@ const PurchaseBills = () => {
                   </select>
                 </div>
                 <div>
-                  <label className="block mb-1 font-semibold flex items-center gap-1">
+                  <label className="mb-1 font-semibold flex items-center gap-1">
                     <Warehouse size={14} /> Warehouse
                   </label>
                   <select className="border p-2 rounded w-full" {...register("warehouse")}>
@@ -317,7 +317,7 @@ const PurchaseBills = () => {
               </div>
 
               <div>
-                <label className="block mb-1 font-semibold flex items-center gap-1">
+                <label className="mb-1 font-semibold flex items-center gap-1">
                   <StickyNote size={14} /> Notes
                 </label>
                 <textarea className="border p-2 rounded w-full resize-none" rows={3} {...register("notes")} />

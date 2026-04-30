@@ -1,0 +1,10 @@
+django
+pillow
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+PyJWT
+django-cors-headers
+python-dotenv
+gunicorn
+whitenoise
